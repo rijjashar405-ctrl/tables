@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Movie Table</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #121212;
+            padding: 20px;
+            color: white;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #1e1e1e;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 0 25px rgba(255, 0, 0, 0.4);
+            transition: 0.3s;
+        }
+
+        th {
+            background: #ffcc00;
+            padding: 14px;
+            font-size: 18px;
+            text-align: center;
+            color: black;
+        }
+
+        td {
+            padding: 12px;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        tr:nth-child(even) {
+            background: #2b2b2b;
+        }
+
+        tr:nth-child(odd) {
+            background: #333;
+        }
+
+        table,
+        th,
+        td {
+            border: 2px solid #ff4444;
+        }
+
+        /* Hover Effect */
+        tr:hover {
+            background: #ff5555;
+            color: white;
+            transition: 0.3s;
+            transform: scale(1.01);
+        }
+
+        /* Poster image styling */
+        img {
+            width: 70px;
+            height: 100px;
+            border-radius: 6px;
+            border: 2px solid #ffcc00;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            table {
+                font-size: 12px;
+            }
+
+            img {
+                width: 50px;
+                height: 70px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h2 style="text-align:center; color:#ffcc00;">🎬 Movie Table</h2>
+
+    <table>
+        <tr>
+            <th>Poster</th>
+            <th>Film</th>
+            <th>Male Actor</th>
+            <th>Female Actor</th>
+            <th>Year</th>
+        </tr>
+
+        <tr>
+            <td><img src="https://via.placeholder.com/70x100?text=MI" alt="Mission Impossible"></td>
+            <td>Mission Impossible</td>
+            <td>Tom Cruise</td>
+            <td>Rebecca Ferguson, Michelle Monaghan</td>
+            <td>2018</td>
+        </tr>
+
+        <tr>
+            <td><img src="https://via.placeholder.com/70x100?text=JP" alt="Jurassic Park"></td>
+            <td>Jurassic Park</td>
+            <td>Sam Neill, Jeff Goldblum</td>
+            <td>Laura Dern, Ariana Richards</td>
+            <td>1993</td>
+        </tr>
+
+        <tr>
+            <td><img src="https://via.placeholder.com/70x100?text=Lucy" alt="Lucy"></td>
+            <td>Lucy</td>
+            <td>Morgan Freeman, Choi Min-sik</td>
+            <td>Scarlett Johansson</td>
+            <td>2014</td>
+        </tr>
+
+        <tr>
+            <td><img src="https://via.placeholder.com/70x100?text=Titanic" alt="Titanic"></td>
+            <td>Titanic</td>
+            <td>Leonardo DiCaprio, Billy Zane</td>
+            <td>Kate Winslet, Frances Fisher</td>
+            <td>1997</td>
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
